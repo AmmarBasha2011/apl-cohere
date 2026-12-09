@@ -1,18 +1,19 @@
 {
-  "name": "cohere",
-  "version": "1.0.0",
-  "title": "مكتبة cohere للغة APL",
-  "description": "واجهة كوهير. كلمات عربية للغة APL تلف حزمة cohere.",
-  "entry": "cohere_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cohere"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cohere"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cohere"
+ "name": "cohere",
+ "version": "1.0.0",
+ "title": "مكتبة cohere للغة APL",
+ "description": "واجهة كوهير. كلمات عربية للغة APL تلف حزمة cohere.",
+ "entry": "cohere_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cohere"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cohere"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cohere",
+ "package": "cohere"
 }
